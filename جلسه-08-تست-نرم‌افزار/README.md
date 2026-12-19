@@ -1,5 +1,5 @@
 # جلسه هشتم: استراتژی‌ها و تکنیک‌های تست نرم‌افزار
-**موضوع:** Software Testing Strategies and Techniques | **منبع:** پرسمن و ماکسیم، فصل‌های ۱۹ و ۲۰
+**موضوع:** Software Testing Strategies and Techniques
 
 ## مفاهیم پایه
 - **Error (خطای انسانی):** تصمیم یا برداشت اشتباه که می‌تواند مشکل ایجاد کند.
