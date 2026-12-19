@@ -1,5 +1,5 @@
 # جلسه یازدهم: تخمین، زمان‌بندی و نگهداری نرم‌افزار
-**موضوع:** Software Estimation, Scheduling and Maintenance | **منبع:** پرسمن و ماکسیم، فصل‌های ۲۵ و ۲۷
+**موضوع:** Software Estimation, Scheduling and Maintenance
 
 ## تخمین (Estimation)
 پیش‌بینی منابع، تلاش یا زمان موردنیاز پروژه است. تخمین اولیه قطعی نیست و با اطلاعات جدید اصلاح می‌شود.
