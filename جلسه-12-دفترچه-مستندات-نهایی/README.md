@@ -58,6 +58,3 @@
 | ۱۰ | مدیریت ریسک |
 | ۱۱ | تخمین، زمان‌بندی و نگهداری |
 | ۱۲ | مستندات نهایی |
-
-## منبع
-Roger S. Pressman و Bruce R. Maxim، *Software Engineering: A Practitioner's Approach*، ویرایش نهم.
