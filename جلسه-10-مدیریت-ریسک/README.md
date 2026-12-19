@@ -1,5 +1,5 @@
 # جلسه دهم: مدیریت پروژه و تحلیل ریسک
-**موضوع:** Software Project Management and Risk Analysis | **منبع:** پرسمن و ماکسیم، فصل‌های ۲۴ و ۲۶
+**موضوع:** Software Project Management and Risk Analysis
 
 ## ریسک (Risk)
 رویداد نامطمئنی است که در صورت وقوع می‌تواند روی زمان، هزینه، کیفیت یا هدف پروژه اثر بگذارد.
